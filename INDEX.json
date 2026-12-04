@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "e289-boundary-cascade-2026-11-25",
+  "seal": "OMEGA-000000244",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-25T15:05:23Z",
+  "sealed_merkle_root": "e51f6de350777709935debac5d7ad7e3406d082c7a20e21d3b656b46dec4550d",
+  "root_matches": true,
+  "study_verdict": "NOT_SUPPORTED"
+ }
+]

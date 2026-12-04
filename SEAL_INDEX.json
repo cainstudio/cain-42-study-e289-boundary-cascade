@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e289-boundary-cascade-2026-11-25": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e289-boundary-cascade-2026-11-25/",
+   "decision_id": "fd_c7e9db9abbbe4bfdb08eb82c",
+   "ip_flagged": 0,
+   "merkle_root": "e51f6de350777709935debac5d7ad7e3406d082c7a20e21d3b656b46dec4550d",
+   "seal_label": "OMEGA-000000244",
+   "seal_number": 244,
+   "sealed_at": "2026-11-25T15:05:23Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e289_offline.py: exit 0 \u00b7 {\"schema\": \"cain42.e289.verify.v1\", \"checks\": 20, \"passed\": 20, \"failed\": [], \"verdict\": \"NOT_SUPPORTED\", \"external_review\": \"NOT_OBTAINED\"}"
+  }
+ }
+}
